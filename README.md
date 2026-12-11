@@ -1,3 +1,8 @@
+<!-- ALIBODAMA_PROJECT_PREVIEW -->
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Alibodama/Alibodama/main/assets/projects/cloudflare-telegram.svg" width="100%" alt="Alibodama Cloudflare Telegram — ALIBODAMA project preview" />
+</div>
+
 <div dir="rtl" align="center">
 
 **فارسی** · [English](README.en.md)
