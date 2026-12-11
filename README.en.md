@@ -14,7 +14,7 @@ A stable connection to Telegram with no extra applications — just one domain a
 
 ![Platform](https://img.shields.io/badge/platform-Cloudflare%20Workers%20%7C%20Pages-F38020?logo=cloudflare&logoColor=white)
 ![Version](https://img.shields.io/badge/version-2.2-blue)
-![License](https://img.shields.io/badge/license-MIT-green)
+![License](https://img.shields.io/badge/license-not%20specified-lightgrey)
 ![Backend](https://img.shields.io/badge/backend-zero_database-9cf)
 
 </div>
@@ -259,7 +259,7 @@ Simply replace `PROXY_SECRET` with a new random value and redeploy; all previous
 
 ## 📄 License
 
-This project is released under the MIT License — free to use, modify and distribute.
+This repository currently has no LICENSE file. Redistribution and reuse permissions have not been formally specified; do not assume an open-source license until the owner adds one.
 
 <div align="center">
 
