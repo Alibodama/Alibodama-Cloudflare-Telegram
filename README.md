@@ -14,7 +14,7 @@
 
 ![Platform](https://img.shields.io/badge/platform-Cloudflare%20Workers%20%7C%20Pages-F38020?logo=cloudflare&logoColor=white)
 ![Version](https://img.shields.io/badge/version-2.2-blue)
-![License](https://img.shields.io/badge/license-MIT-green)
+![License](https://img.shields.io/badge/license-not%20specified-lightgrey)
 ![Backend](https://img.shields.io/badge/backend-zero_database-9cf)
 
 </div>
@@ -338,7 +338,7 @@ const TELEGRAM_CHANNEL_URL = 'https://t.me/alibodama';
 
 ## 📄 لایسنس
 
-این پروژه تحت لایسنس MIT منتشر شده است — آزاد برای استفاده، تغییر و انتشار.
+در حال حاضر فایل LICENSE در مخزن وجود ندارد؛ بنابراین شرایط مجوز بازنشر و استفادهٔ مجدد هنوز به‌صورت رسمی مشخص نشده است.
 
 </div>
 
